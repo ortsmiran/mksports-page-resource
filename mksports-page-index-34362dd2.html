@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mk体育 – 稳定的入口与内容起点</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #faf7f2;
+      font-family: "Georgia", "Noto Serif SC", "Times New Roman", serif;
+      color: #2b2b2b;
+      line-height: 1.7;
+      padding: 2rem 1.2rem;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      background: rgba(255, 252, 247, 0.9);
+      padding: 2rem 1.8rem 2.8rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.3rem;
+      color: #1f1f1f;
+      border-left: 6px solid #b7a48b;
+      padding-left: 1.2rem;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      color: #6b5f52;
+      margin: 0.4rem 0 1.8rem 1.8rem;
+      font-style: italic;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-box {
+      background: #f1ede6;
+      padding: 1.8rem 1.6rem;
+      border-radius: 12px;
+      margin: 1.5rem 0 2.2rem 0;
+      border: 1px solid #e2d9cf;
+    }
+
+    .hero-box p {
+      font-size: 1.05rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin-top: 2.2rem;
+      margin-bottom: 0.8rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px dashed #d6cdbf;
+      color: #3a322b;
+    }
+
+    .feature-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin: 1rem 0 0.5rem;
+    }
+
+    .feature-item {
+      background: #f5f0ea;
+      padding: 1rem 1.2rem;
+      border-radius: 10px;
+      flex: 1 1 200px;
+      border-left: 4px solid #c5b5a2;
+    }
+
+    .feature-item strong {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+      font-size: 1rem;
+      color: #3b332a;
+    }
+
+    .feature-item span {
+      font-size: 0.95rem;
+      color: #4f453b;
+    }
+
+    .quote-block {
+      background: #f7f1e9;
+      padding: 1.1rem 1.4rem;
+      margin: 1.8rem 0;
+      border-radius: 8px;
+      border-left: 6px solid #b7a48b;
+      font-size: 0.98rem;
+      color: #3d362f;
+      font-style: normal;
+    }
+
+    .faq-summary {
+      background: #ffffffec;
+      border: 1px solid #e2d7cb;
+      border-radius: 12px;
+      padding: 1.2rem 1.4rem;
+      margin: 1.8rem 0 1.2rem;
+    }
+
+    .faq-summary details {
+      margin: 0.6rem 0;
+    }
+
+    .faq-summary summary {
+      font-weight: 500;
+      cursor: pointer;
+      color: #3b332a;
+      padding: 0.2rem 0;
+      font-size: 0.98rem;
+    }
+
+    .faq-summary p {
+      margin: 0.4rem 0 0.2rem 0.8rem;
+      font-size: 0.93rem;
+      color: #4f453b;
+    }
+
+    .bottom-links {
+      margin-top: 2.8rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid #ddd2c4;
+      font-size: 0.92rem;
+      color: #4e453a;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+
+    .bottom-links a {
+      color: #5c4e3f;
+      text-decoration: none;
+      border-bottom: 1px dotted #b7a48b;
+      padding-bottom: 1px;
+      transition: border-color 0.2s;
+    }
+
+    .bottom-links a:hover {
+      border-bottom: 1px solid #5c4e3f;
+    }
+
+    .inline-link {
+      color: #4f3f2f;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: #c5b5a2;
+      font-weight: 400;
+    }
+
+    .inline-link:hover {
+      text-decoration-color: #3b332a;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1rem 0.8rem;
+      }
+      .page {
+        padding: 1.5rem 1rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+        padding-left: 0.8rem;
+      }
+      .subhead {
+        margin-left: 0.8rem;
+        font-size: 0.9rem;
+      }
+      .hero-box {
+        padding: 1.2rem;
+      }
+      .feature-grid {
+        flex-direction: column;
+        gap: 0.8rem;
+      }
+      .feature-item {
+        flex: 1 1 auto;
+      }
+      .bottom-links {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .page {
+        padding: 1rem 0.8rem;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <h1>mk体育</h1>
+  <div class="subhead">一个平静而确定的起点</div>
+
+  <!-- hero 区：稳定入口与页面说明 -->
+  <div class="hero-box">
+    <p>信息纷杂的线上世界，一个长久的、可靠的入口反而变得稀缺。这也是为什么我们反复回到同一个地方——不需要重新寻找，不需要面对突然变动的地址。</p>
+    <p><a href="https://mksports-page.com" class="inline-link">mk体育</a> 正是这样一个地方：页面结构清晰，内容围绕体育资讯与信息索引展开，多年来保持一贯的访问路径，没有不必要的跳转或隐藏页面。</p>
+    <p>对于习惯从书签或直接输入地址开始一天的人来说，这份稳定本身就是一种信任。</p>
+  </div>
+
+  <!-- 优势区 -->
+  <div class="section-title">一些简单的特点</div>
+  <div class="feature-grid">
+    <div class="feature-item">
+      <strong>路径直白</strong>
+      <span>没有多层跳转，打开即是内容主体，减少中间页带来的不确定感。</span>
+    </div>
+    <div class="feature-item">
+      <strong>信息结构一致</strong>
+      <span>页面模块多年保持相似布局，熟悉后可以快速定位到自己需要的栏目。</span>
+    </div>
+    <div class="feature-item">
+      <strong>低负载，快响应</strong>
+      <span>页面轻量，不堆积脚本和追踪器，在多数网络环境下都能较快加载。</span>
+    </div>
+  </div>
+
+  <!-- 说明区：从场景切入 -->
+  <div class="section-title">什么场景下会想到它</div>
+  <p style="margin: 0.6rem 0 1.2rem 0;">有时候并不是为了追逐最新消息，而是需要一个熟悉的页面来浏览体育相关的内容——比分、赛程、队伍动态，或者只是想看看当天有哪些比赛。打开 <a href="https://mksports-page.com" class="inline-link">mk体育</a> 这个动作本身，就已经完成了从“寻找”到“阅读”的转换。</p>
+
+  <!-- 引用块/提示框 -->
+  <div class="quote-block">
+    “一个站点如果每次访问都能保持同样的地址和结构，它就不再只是一个链接，而成为日常路径的一部分。”
+  </div>
+
+  <!-- FAQ 摘要 -->
+  <div class="section-title">一些常见疑问</div>
+  <div class="faq-summary">
+    <details>
+      <summary>mk体育 主要提供什么内容？</summary>
+      <p>页面以体育信息聚合为主，涵盖赛事预告、结果汇总以及部分背景资料，定位是信息索引与内容入口。</p>
+    </details>
+    <details>
+      <summary>页面会频繁变动地址吗？</summary>
+      <p>截至目前，主地址保持长期有效。如果未来有结构调整，也会在页面上给出清晰说明。</p>
+    </details>
+    <details>
+      <summary>移动端阅读体验如何？</summary>
+      <p>页面针对不同屏幕做了基本适配，在手机和电脑上都能正常浏览，没有强制横屏或缩放限制。</p>
+    </details>
+  </div>
+
+  <!-- 底部链接区 -->
+  <div class="bottom-links">
+    <span>稳定入口：<a href="https://mksports-page.com">mk体育</a></span>
+    <span>页面说明 · 日常索引</span>
+    <span>— 2025</span>
+  </div>
+</div>
+</body>
+</html>
